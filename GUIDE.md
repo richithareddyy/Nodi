@@ -10,7 +10,7 @@ Agent → Gateway → Identity + contract + ancestors → Policy + intent
                                               Protected tool adapter
 ```
 
-**[Try the sandbox](https://agentvisa.onrender.com)** (free instance, so it may need a moment to wake up). This is a working prototype: tool effects are simulated, and the intent check only supports monitor procurement. It doesn't claim production readiness or general protection against prompt injection. The [ecosystem review](docs/landscape.md) covers the existing work in this area.
+**[Try the sandbox](https://nodi-7fsc.onrender.com/)** (free instance, so it may need a moment to wake up). This is a working prototype: tool effects are simulated, and the intent check only supports monitor procurement. It doesn't claim production readiness or general protection against prompt injection. The [ecosystem review](docs/landscape.md) covers the existing work in this area.
 
 | Scenario | Result |
 | --- | --- |
